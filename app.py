@@ -103,7 +103,7 @@ color_map = {"No Stroke": "#0000FF", "Stroke": "#FFFFFF"}
 TITLE_FONT_SIZE = 26
 AXIS_FONT_SIZE = 18
 LABEL_FONT_SIZE = 20
-
+color_map_bp = {"No Stroke": "#0000FF", "Stroke": "#D3C3D3"}
 # Dashboard Layout
 row1_col1, spacer1, row1_col2 = st.columns([4, 0.5, 4])
 
@@ -179,7 +179,7 @@ with row2_col1:
         y="avg_glucose_level",
         color="Stroke Status",
         title="3. Glucose Risk Levels",
-        color_discrete_map=color_map,
+        color_discrete_map=color_map_bp,
         category_orders={"Stroke Status": ["No Stroke", "Stroke"]},
         template="plotly_white",
     )
